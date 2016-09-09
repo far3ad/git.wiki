@@ -4,4 +4,4 @@ git reset HEAD^ # remove commit locally
 git push origin +HEAD # force-push the new HEAD commit  
 If you want to still have it in your local repository and only remove it from the remote, then you can use:  
 
-git push origin +HEAD^:<name of your branch, most likely 'master'>  
+git push origin +HEAD^:\<name of your branch, most likely 'master'\>  
